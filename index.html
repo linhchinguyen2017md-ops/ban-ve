@@ -440,7 +440,7 @@
         <input
           type="text"
           id="searchInput"
-          placeholder="Tìm theo phân hệ, mã P&ID hoặc hệ thống (vd: Tuabin, Nước cấp, Lò hơi)..."
+          placeholder="Tìm theo phân hệ, mã P&ID hoặc thiết bị (vd: Tuabin, Lò hơi, Tro xỉ, Khí nén, EDG, Xử lý nước)..."
           autocomplete="off"
         />
       </div>
@@ -480,15 +480,39 @@
         tags: ["Lò CFB", "Bao hơi", "Quá nhiệt", "Khói gió", "Cyclone", "Sootblower"]
       },
       {
-        code: "PID-03 • PHỤ TRỢ (BOP)",
-        title: "Hệ thống Phụ trợ chung",
-        description: "Sơ đồ P&ID hệ thống nước tuần hoàn, nước làm mát kín (CCW), khí nén điều khiển & dịch vụ, xử lý nước và hóa chất.",
-        file: "PID_BOP_MongDuong1_Offline.html",
-        status: "pending",
-        tags: ["Nước làm mát kín", "Nước tuần hoàn", "Khí nén", "Xử lý nước", "Clo"]
+        code: "PID-03 • TBP 1",
+        title: "Thiết bị phụ — Hệ thống chung",
+        description: "Sơ đồ P&ID các hệ thống phụ trợ chung toàn nhà máy, đường ống liên kết tổ máy và phân phối môi chất dùng chung.",
+        file: "PID_TBP_1_HeThongChung_Offline.html",
+        status: "ready",
+        tags: ["TBP 1", "Hệ thống chung", "Phụ trợ tổ máy"]
       },
       {
-        code: "PID-04 • ĐIỆN & DCS",
+        code: "PID-04 • TBP 2",
+        title: "Thiết bị phụ — Tro xỉ, Than & Đá vôi",
+        description: "Sơ đồ P&ID hệ thống cấp than, vận chuyển đá vôi, thải tro bay, thải xỉ đáy lò và lọc bụi tĩnh điện.",
+        file: "PID_TBP_2_TroXi_Than_DaVoi_Offline.html",
+        status: "ready",
+        tags: ["TBP 2", "Tro xỉ", "Than", "Đá vôi", "Lọc bụi"]
+      },
+      {
+        code: "PID-05 • TBP 3",
+        title: "Thiết bị phụ — BOP, Bơm, Lò phụ, Khí nén & EDG",
+        description: "Sơ đồ P&ID trạm bơm BOP, hệ thống lò hơi phụ, máy nén khí điều khiển & dịch vụ, và máy phát Diesel sự cố (EDG).",
+        file: "PID_TBP_3_BOP_Bom_LoPhu_KhiNen_EDG_Offline.html",
+        status: "ready",
+        tags: ["TBP 3", "BOP", "Trạm bơm", "Lò phụ", "Khí nén", "EDG"]
+      },
+      {
+        code: "PID-06 • TBP 4",
+        title: "Thiết bị phụ — Xử lý nước, Hóa chất & Logic",
+        description: "Sơ đồ P&ID trạm xử lý nước khử khoáng, châm hóa chất, xử lý nước thải và các sơ đồ logic điều khiển liên quan.",
+        file: "PID_TBP_4_XuLyNuoc_HoaChat_Logic_Offline.html",
+        status: "ready",
+        tags: ["TBP 4", "Xử lý nước", "Hóa chất", "Logic điều khiển"]
+      },
+      {
+        code: "PID-07 • ĐIỆN & DCS",
         title: "Hệ thống Điện, Đo lường & Bảo vệ",
         description: "Sơ đồ khối hệ thống điều khiển DCS Ovation, bảo vệ tuabin Mark VIe, hệ thống làm mát máy phát (Hydro, nước Stator, dầu chèn).",
         file: "PID_Dien_DCS_MongDuong1_Offline.html",
