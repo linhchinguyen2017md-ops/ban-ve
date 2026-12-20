@@ -14,7 +14,6 @@
       --text-primary: #f1f5f9;
       --text-secondary: #94a3b8;
       --accent-cyan: #38bdf8;
-      --accent-amber: #f59e0b;
       --status-ready: #ef4444;     /* Đỏ SCADA: Đang hoạt động / Sẵn sàng */
       --status-ready-bg: rgba(239, 68, 68, 0.14);
       --status-pending: #22c55e;   /* Xanh lá SCADA: Dự phòng / Chờ cập nhật */
@@ -41,7 +40,6 @@
       line-height: 1.5;
     }
 
-    /* Header */
     header {
       background: rgba(15, 23, 42, 0.9);
       backdrop-filter: blur(10px);
@@ -131,7 +129,6 @@
       background: var(--status-pending);
     }
 
-    /* Main */
     main {
       max-width: 1120px;
       width: 100%;
@@ -140,7 +137,6 @@
       flex: 1;
     }
 
-    /* Toolbar */
     .toolbar {
       display: flex;
       flex-wrap: wrap;
@@ -210,7 +206,6 @@
       color: var(--accent-cyan);
     }
 
-    /* Grid */
     .grid {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
@@ -384,7 +379,6 @@
       background: rgba(15, 23, 42, 0.7);
     }
 
-    /* Toast */
     .toast {
       position: fixed;
       bottom: 20px;
@@ -468,20 +462,13 @@
   <div class="toast" id="toast"></div>
 
   <script>
-    /**
-     * =====================================================================
-     * CẤU HÌNH DANH SÁCH CÁC PHẦN BẢN VẼ P&ID
-     * Khi có thêm file HTML mới, chỉ cần đổi status thành "ready"
-     * và điền chính xác tên file vào trường "file".
-     * =====================================================================
-     */
     const PID_MODULES = [
       {
         code: "PID-01 • TUABIN",
         title: "Mảng Tuabin & Thiết bị phụ",
         description: "Sơ đồ P&ID cụm tuabin hơi, hệ thống hơi chính/tái nhiệt, dầu bôi trơn, dầu điều khiển thủy lực, hơi chèn, nước ngưng, nước cấp và bình gia nhiệt.",
         file: "PID_Tuabin_MongDuong1_Offline.html",
-        status: "ready", // "ready" | "pending"
+        status: "ready",
         tags: ["Tuabin hơi", "Hơi chính", "Dầu bôi trơn", "Thủy lực", "Hơi chèn", "Nước ngưng", "Nước cấp"]
       },
       {
@@ -489,7 +476,7 @@
         title: "Mảng Lò hơi CFB",
         description: "Sơ đồ P&ID hệ thống bao hơi, bộ quá nhiệt, tái nhiệt, cyclone - loopseal, hệ thống gió - khói, nhiên liệu than, đá vôi và xả đáy.",
         file: "PID_LoHoi_MongDuong1_Offline.html",
-        status: "pending",
+        status: "ready",
         tags: ["Lò CFB", "Bao hơi", "Quá nhiệt", "Khói gió", "Cyclone", "Sootblower"]
       },
       {
